@@ -224,5 +224,5 @@ will _not_ be counted against any other files in the folder.
 
 Custom aggregators won't show up in `LogConsole` UI but they can use existing aggregation framework to do
 own logs processing. In order to implement own aggregator just inherit from
-[`BaseLogAggregator`](../../blob/master/Source/BaseLogAggregator.cs), implement abstract
+[`BaseLogAggregator`](../blob/master/Source/BaseLogAggregator.cs), implement abstract
 methods, and call `StartCapture()` when the time is right. Performance settings handling will come for free.
